@@ -9,7 +9,6 @@
 ![RabbitMQ](https://img.shields.io/badge/RabbitMQ-MassTransit-FF6600?logo=rabbitmq&logoColor=white)
 ![ML.NET](https://img.shields.io/badge/ML.NET-4-512BD4?logo=dotnet&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-Compose-2496ED?logo=docker&logoColor=white)
-![Tests](https://img.shields.io/badge/tests-494_passing-2EA44F)
 
 **Citizens report incidents on a map; moderators approve them before anyone sees them.**
 **Four ASP.NET Core microservices over RabbitMQ, with two React apps in front.**
@@ -175,7 +174,7 @@ sequenceDiagram
 | React 18, Vite 6, MUI 6 | The public and the moderation app |
 | Leaflet + OpenStreetMap | Maps, clustering, the heat-map layer and address search |
 | MUI X Charts | Statistics charts |
-| xUnit, NSubstitute, MassTransit test harness, Vitest, Testing Library | 345 backend and 149 frontend tests |
+| xUnit, NSubstitute, MassTransit test harness, Vitest, Testing Library | 345 backend tests; 74 in the public app and 75 in the moderation app |
 | Docker + Docker Compose | The whole stack in one command |
 | GitHub Actions | Build, test, database and end-to-end smoke tests, deploys |
 | Render, managed PostgreSQL, managed RabbitMQ | The live demo, on free tiers |
